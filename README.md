@@ -50,7 +50,7 @@ Prompt Engineering.
         ↓
 Vector Databases.
         ↓
-       RAG
+       RAG.
         ↓
 Fine-Tuning
         ↓
