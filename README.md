@@ -56,7 +56,7 @@ Fine-Tuning
         ↓
 LLM Evaluation
         ↓
-AI Agents
+AI Agents.
         ↓
 Production LLM Systems.
 
