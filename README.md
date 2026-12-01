@@ -52,7 +52,7 @@ Vector Databases.
         ↓
        RAG.
         ↓
-Fine-Tuning
+Fine-Tuning.
         ↓
 LLM Evaluation
         ↓
