@@ -54,7 +54,7 @@ Vector Databases.
         ↓
 Fine-Tuning.
         ↓
-LLM Evaluation
+LLM Evaluation.
         ↓
 AI Agents.
         ↓
